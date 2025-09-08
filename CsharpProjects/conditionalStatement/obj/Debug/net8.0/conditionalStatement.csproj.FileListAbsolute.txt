@@ -1,0 +1,14 @@
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/bin/Debug/net8.0/conditionalStatement
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/bin/Debug/net8.0/conditionalStatement.deps.json
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/bin/Debug/net8.0/conditionalStatement.runtimeconfig.json
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/bin/Debug/net8.0/conditionalStatement.dll
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/bin/Debug/net8.0/conditionalStatement.pdb
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/obj/Debug/net8.0/conditionalStatement.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/obj/Debug/net8.0/conditionalStatement.AssemblyInfoInputs.cache
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/obj/Debug/net8.0/conditionalStatement.AssemblyInfo.cs
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/obj/Debug/net8.0/conditionalStatement.csproj.CoreCompileInputs.cache
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/obj/Debug/net8.0/conditionalStatement.dll
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/obj/Debug/net8.0/refint/conditionalStatement.dll
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/obj/Debug/net8.0/conditionalStatement.pdb
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/obj/Debug/net8.0/conditionalStatement.genruntimeconfig.cache
+/Users/hungnguyen/Desktop/CsharpProjects/conditionalStatement/obj/Debug/net8.0/ref/conditionalStatement.dll

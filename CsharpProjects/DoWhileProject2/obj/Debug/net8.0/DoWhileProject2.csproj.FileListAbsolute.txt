@@ -1,0 +1,14 @@
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/bin/Debug/net8.0/DoWhileProject2
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/bin/Debug/net8.0/DoWhileProject2.deps.json
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/bin/Debug/net8.0/DoWhileProject2.runtimeconfig.json
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/bin/Debug/net8.0/DoWhileProject2.dll
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/bin/Debug/net8.0/DoWhileProject2.pdb
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/obj/Debug/net8.0/DoWhileProject2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/obj/Debug/net8.0/DoWhileProject2.AssemblyInfoInputs.cache
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/obj/Debug/net8.0/DoWhileProject2.AssemblyInfo.cs
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/obj/Debug/net8.0/DoWhileProject2.csproj.CoreCompileInputs.cache
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/obj/Debug/net8.0/DoWhileProject2.dll
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/obj/Debug/net8.0/refint/DoWhileProject2.dll
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/obj/Debug/net8.0/DoWhileProject2.pdb
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/obj/Debug/net8.0/DoWhileProject2.genruntimeconfig.cache
+/Users/hungnguyen/Desktop/CsharpProjects/DoWhileProject2/obj/Debug/net8.0/ref/DoWhileProject2.dll

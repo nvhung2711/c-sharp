@@ -1,0 +1,14 @@
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/bin/Debug/net8.0/ContosoPets
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/bin/Debug/net8.0/ContosoPets.deps.json
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/bin/Debug/net8.0/ContosoPets.runtimeconfig.json
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/bin/Debug/net8.0/ContosoPets.dll
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/bin/Debug/net8.0/ContosoPets.pdb
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/obj/Debug/net8.0/ContosoPets.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/obj/Debug/net8.0/ContosoPets.AssemblyInfoInputs.cache
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/obj/Debug/net8.0/ContosoPets.AssemblyInfo.cs
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/obj/Debug/net8.0/ContosoPets.csproj.CoreCompileInputs.cache
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/obj/Debug/net8.0/ContosoPets.dll
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/obj/Debug/net8.0/refint/ContosoPets.dll
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/obj/Debug/net8.0/ContosoPets.pdb
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/obj/Debug/net8.0/ContosoPets.genruntimeconfig.cache
+/Users/hungnguyen/Desktop/CsharpProjects/ContosoPets/obj/Debug/net8.0/ref/ContosoPets.dll

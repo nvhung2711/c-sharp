@@ -1,0 +1,14 @@
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/obj/Debug/net8.0/SwitchStatement.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/obj/Debug/net8.0/SwitchStatement.AssemblyInfoInputs.cache
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/obj/Debug/net8.0/SwitchStatement.AssemblyInfo.cs
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/obj/Debug/net8.0/SwitchStatement.csproj.CoreCompileInputs.cache
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/bin/Debug/net8.0/SwitchStatement
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/bin/Debug/net8.0/SwitchStatement.deps.json
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/bin/Debug/net8.0/SwitchStatement.runtimeconfig.json
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/bin/Debug/net8.0/SwitchStatement.dll
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/bin/Debug/net8.0/SwitchStatement.pdb
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/obj/Debug/net8.0/SwitchStatement.dll
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/obj/Debug/net8.0/refint/SwitchStatement.dll
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/obj/Debug/net8.0/SwitchStatement.pdb
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/obj/Debug/net8.0/SwitchStatement.genruntimeconfig.cache
+/Users/hungnguyen/Desktop/CsharpProjects/SwitchStatement/obj/Debug/net8.0/ref/SwitchStatement.dll

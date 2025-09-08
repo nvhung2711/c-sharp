@@ -1,0 +1,14 @@
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/bin/Debug/net8.0/TestProject
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/bin/Debug/net8.0/TestProject.deps.json
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/bin/Debug/net8.0/TestProject.runtimeconfig.json
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/bin/Debug/net8.0/TestProject.dll
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/bin/Debug/net8.0/TestProject.pdb
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/obj/Debug/net8.0/TestProject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/obj/Debug/net8.0/TestProject.AssemblyInfoInputs.cache
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/obj/Debug/net8.0/TestProject.AssemblyInfo.cs
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/obj/Debug/net8.0/TestProject.csproj.CoreCompileInputs.cache
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/obj/Debug/net8.0/TestProject.dll
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/obj/Debug/net8.0/refint/TestProject.dll
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/obj/Debug/net8.0/TestProject.pdb
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/obj/Debug/net8.0/TestProject.genruntimeconfig.cache
+/Users/hungnguyen/Desktop/CsharpProjects/TestProject/obj/Debug/net8.0/ref/TestProject.dll
